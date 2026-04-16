@@ -1,0 +1,10 @@
+{
+  "slug": "java-full-stack",
+  "title": "Learn Java Full Stack in 10 Days",
+  "tagline": "Spring Boot + REST + JPA + React — from zero to interview-ready in 10 days.",
+  "difficulty": "intermediate",
+  "total_minutes": 600,
+  "quiz_categories": ["Java", "Spring Boot", "JPA", "REST"],
+  "lms_url": "https://vibelearner.com/tracks/java-full-stack",
+  "pedagogy": "concept-first, AI-for-code"
+}
